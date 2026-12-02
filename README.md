@@ -24,3 +24,7 @@ When the speaker changes location, the user opens the app, connects to the speak
 ### Playback control
 
 Once the speaker has joined the network, the app controls moOde playback: volume, play and pause, and source.
+
+## Implementation plan
+
+The first version is planned in [docs/overview.md](docs/overview.md). That page links the Pi service, the iOS app, and the two flows. No application code is in this repository yet.
